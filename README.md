@@ -1,18 +1,41 @@
-# 💫 About Me:
-Hi there, I'm Ranarth 👋<br>🚀 Currently building Ranarth GUI. A lightweight, memory-safe, and highly customizable Roblox UI framework designed for game plugins and script hubs.<br><br>🛠️ Tech Stack: Lua / Luau<br><br>📌 Check out my main project: https://github.com/ranarth/Ranarth-GUI
+# Hi, I'm Ranarth
 
+I build small tools and apps, mostly around the things I use every day — reading translated novels, and scripting on Roblox.
 
-## 🌐 Socials:
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/ayaseishere) 
+## Featured Projects
 
-# 💻 Tech Stack:
-![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=ranarth&theme=catppuccin_mocha&hide_border=false&include_all_commits=false&count_private=false)<br/>
+### [MiruProxy](https://github.com/ranarth/MiruProxy)
+
+A local OpenAI-compatible AI proxy for Android. Point your translation app at MiruProxy and translate light novels, web novels, and manga with your own API keys (Gemini, OpenAI, DeepSeek, OpenRouter, Anthropic), with automatic model fallback when a provider fails. Wrapped in a soft "Pastel Magical Library" interface.
+
+<img src="https://raw.githubusercontent.com/ranarth/MiruProxy/main/docs/images/ui-showcase.png" alt="MiruProxy UI showcase" width="720">
+
+**Tech:** Kotlin · Jetpack Compose · Android
+**Links:** [Download latest release](https://github.com/ranarth/MiruProxy/releases/latest) · [Documentation](https://github.com/ranarth/MiruProxy#readme) · [Bahasa Indonesia](https://github.com/ranarth/MiruProxy/blob/main/README.id.md)
+
+### [Ranarth-GUI](https://github.com/ranarth/Ranarth-GUI)
+
+A lightweight, memory-safe, and highly customizable Roblox UI framework designed for game plugins and script hubs.
+
+**Tech:** Lua · Luau · Roblox
+
+## Tech Stack
+
+![Kotlin](https://img.shields.io/badge/Kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-%234285F4.svg?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+![Android](https://img.shields.io/badge/Android-%233DDC84.svg?style=for-the-badge&logo=android&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white)
+
+## Socials
+
+[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/ayaseishere)
+
+## GitHub Stats
+
+![](https://github-readme-stats.shion.dev/api?username=ranarth&theme=catppuccin_mocha&hide_border=false&include_all_commits=true&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=ranarth&theme=catppuccin_mocha&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=ranarth&theme=catppuccin_mocha&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=ranarth&theme=catppuccin_mocha&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
 ---
-[![](https://komarev.com/ghpvc/?username=ranarth&icon=3&color=6)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[![](https://komarev.com/ghpvc/?username=ranarth&icon=3&color=8a7dff)](https://visitcount.itsvg.in)
