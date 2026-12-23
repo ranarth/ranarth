@@ -32,11 +32,11 @@ A lightweight, memory-safe, and highly customizable Roblox UI framework designed
 
 ## Most Used Languages
 
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=ranarth&theme=catppuccin_mocha&hide_border=false&include_all_commits=true&count_private=false&layout=donut&langs_count=10&card_width=495)
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=ranarth&theme=catppuccin_mocha&hide_border=false&include_all_commits=true&count_private=false&layout=donut&langs_count=10&card_width=495)
 
 ## GitHub Stats
 
-![](https://github-readme-stats.shion.dev/api?username=ranarth&theme=catppuccin_mocha&hide_border=false&include_all_commits=true&count_private=false)<br/>
+![](https://github-readme-stats.vercel.app/api?username=ranarth&theme=catppuccin_mocha&hide_border=false&include_all_commits=true&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=ranarth&theme=catppuccin_mocha&hide_border=false)
 
 ---
