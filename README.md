@@ -6,6 +6,10 @@ I build small tools and apps, mostly around the things I use every day — readi
 
 ### [MiruProxy](https://github.com/ranarth/MiruProxy)
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ranarth/MiruProxy/main/app/src/main/res/drawable-nodpi/ic_launcher_art.png" alt="MiruProxy app icon" width="160">
+</p>
+
 A local OpenAI-compatible AI proxy for Android. Point your translation app at MiruProxy and translate light novels, web novels, and manga with your own API keys (Gemini, OpenAI, DeepSeek, OpenRouter, Anthropic), with automatic model fallback when a provider fails. Wrapped in a soft "Pastel Magical Library" interface.
 
 <img src="https://raw.githubusercontent.com/ranarth/MiruProxy/main/docs/images/ui-showcase.png" alt="MiruProxy UI showcase" width="720">
