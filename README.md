@@ -30,11 +30,14 @@ A lightweight, memory-safe, and highly customizable Roblox UI framework designed
 
 [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/ayaseishere)
 
+## Most Used Languages
+
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=ranarth&theme=catppuccin_mocha&hide_border=false&include_all_commits=true&count_private=false&layout=donut&langs_count=10&card_width=495)
+
 ## GitHub Stats
 
 ![](https://github-readme-stats.shion.dev/api?username=ranarth&theme=catppuccin_mocha&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=ranarth&theme=catppuccin_mocha&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=ranarth&theme=catppuccin_mocha&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+![](https://streak-stats.demolab.com/?user=ranarth&theme=catppuccin_mocha&hide_border=false)
 
 ---
 
