@@ -15,9 +15,16 @@ A local OpenAI-compatible AI proxy for Android. Point your translation app at Mi
 
 ### [Ranarth-GUI](https://github.com/ranarth/Ranarth-GUI)
 
-A lightweight, memory-safe, and highly customizable Roblox UI framework designed for game plugins and script hubs.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ranarth/Ranarth-GUI/main/docs/images/tap-icon.png" alt="Ranarth GUI logo" width="160">
+</p>
+
+A lightweight, memory-safe, and highly customizable Roblox UI framework designed for game plugins and script hubs, with 10 built-in themes that each have a live animated background effect and a floating logo minimize button.
+
+<img src="https://raw.githubusercontent.com/ranarth/Ranarth-GUI/main/docs/images/themes/01-space.jpg" alt="Ranarth GUI Space theme" width="720">
 
 **Tech:** Lua · Luau · Roblox
+**Links:** [Download latest release](https://github.com/ranarth/Ranarth-GUI/releases/latest) · [Documentation](https://github.com/ranarth/Ranarth-GUI#readme) · [Bahasa Indonesia](https://github.com/ranarth/Ranarth-GUI/blob/main/README.id.md)
 
 ## Tech Stack
 
