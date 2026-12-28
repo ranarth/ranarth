@@ -10,23 +10,10 @@ I build small tools and apps, mostly around the things I use every day — readi
   <img src="https://raw.githubusercontent.com/ranarth/Yomika/main/assets/yomika-banner.png" alt="Yomika — Manga &amp; Light Novels, Translated In-App" width="100%">
 </p>
 
-A reader for novels, manga, and video on Android with built-in AI translation — a fork of MiruTime with a redesigned interface and a new app icon, response-path support and a test button for OpenAI-compatible providers, MiruProxy-style translation logs, a resumable partial translation cache, a global and per-book glossary, and in-app update notifications.
+A reader for novels, manga, and video on Android with built-in AI translation — a fork of MiruTime with a redesigned interface and a new app icon, response-path support and a test button for OpenAI-compatible providers, terminal-style translation logs, a resumable partial translation cache, a global and per-book glossary, and in-app update notifications.
 
 **Tech:** Kotlin · Jetpack Compose · Android
 **Links:** [Download latest release](https://github.com/ranarth/Yomika/releases/latest) · [Documentation](https://github.com/ranarth/Yomika#readme) · [Bahasa Indonesia](https://github.com/ranarth/Yomika/blob/main/README.id.md)
-
-### [MiruProxy](https://github.com/ranarth/MiruProxy)
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/ranarth/MiruProxy/main/app/src/main/res/drawable-nodpi/ic_launcher_art.png" alt="MiruProxy app icon" width="160">
-</p>
-
-A local OpenAI-compatible AI proxy for Android. Point your translation app at MiruProxy and translate light novels, web novels, and manga with your own API keys (Gemini, OpenAI, DeepSeek, OpenRouter, Anthropic), with automatic model fallback when a provider fails. Wrapped in a soft "Pastel Magical Library" interface.
-
-<img src="https://raw.githubusercontent.com/ranarth/MiruProxy/main/docs/images/ui-showcase.png" alt="MiruProxy UI showcase" width="720">
-
-**Tech:** Kotlin · Jetpack Compose · Android
-**Links:** [Download latest release](https://github.com/ranarth/MiruProxy/releases/latest) · [Documentation](https://github.com/ranarth/MiruProxy#readme) · [Bahasa Indonesia](https://github.com/ranarth/MiruProxy/blob/main/README.id.md)
 
 ### [Ranarth-GUI](https://github.com/ranarth/Ranarth-GUI)
 
