@@ -10,7 +10,7 @@ I build small tools and apps, mostly around the things I use every day — readi
   <img src="https://raw.githubusercontent.com/ranarth/Yomika/main/assets/yomika-banner.png" alt="Yomika — Manga &amp; Light Novels, Translated In-App" width="100%">
 </p>
 
-A reader for novels, manga, and video on Android with built-in AI translation — a fork of MiruTime with a redesigned interface and a new app icon, response-path support and a test button for OpenAI-compatible providers, terminal-style translation logs, a resumable partial translation cache, a global and per-book glossary, and in-app update notifications.
+A reader for novels, manga, and video on Android with built-in AI translation, a global and per-book glossary, 9 trackers including MyAnimeList and AniList, and DNS over HTTPS.
 
 **Tech:** Kotlin · Jetpack Compose · Android
 **Links:** [Download latest release](https://github.com/ranarth/Yomika/releases/latest) · [Documentation](https://github.com/ranarth/Yomika#readme) · [Bahasa Indonesia](https://github.com/ranarth/Yomika/blob/main/README.id.md)
